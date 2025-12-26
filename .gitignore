@@ -1,0 +1,8 @@
+# Ignore compiled binaries
+*.exe
+
+
+# Ignore build/output folders
+exe/
+build/
+bin/
